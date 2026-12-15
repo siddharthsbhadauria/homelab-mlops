@@ -1,24 +1,24 @@
 {
-  "last_updated": "2026-12-15T03:10:38.402051+00:00",
+  "last_updated": "2026-12-15T09:10:43.559693+00:00",
   "model_type": "LocalOutlierFactor",
   "algorithm": "LocalOutlierFactor",
-  "anomaly_rate": 0.007573886556351363,
-  "holdout_recall": 0.984636488340192,
-  "holdout_false_alarm_rate": 0.3358024691358025,
+  "anomaly_rate": 0.007558951606277216,
+  "holdout_recall": 0.9846743295019157,
+  "holdout_false_alarm_rate": 0.3448275862068966,
   "selection": {
     "IsolationForest": {
-      "false_alarm_rate": 0.015637860082304528,
-      "recall": 0.04060356652949246,
-      "score": 0.02496570644718793
+      "false_alarm_rate": 0.017241379310344827,
+      "recall": 0.03667214012041598,
+      "score": 0.019430760810071154
     },
     "LocalOutlierFactor": {
-      "false_alarm_rate": 0.3358024691358025,
-      "recall": 0.984636488340192,
-      "score": 0.6488340192043895
+      "false_alarm_rate": 0.3448275862068966,
+      "recall": 0.9846743295019157,
+      "score": 0.6398467432950191
     }
   },
-  "n_samples_trained": 12147,
+  "n_samples_trained": 12171,
   "features_count": 18,
-  "mlflow_run_id": "51cb0e077600438fbf33c75d57c3b500",
+  "mlflow_run_id": "69146194f85b4124a3016e4f0fbf7fae",
   "status": "HEALTHY"
 }
