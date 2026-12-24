@@ -1,0 +1,24 @@
+{
+  "last_updated": "2026-12-24T03:13:12.344539+00:00",
+  "model_type": "LocalOutlierFactor",
+  "algorithm": "LocalOutlierFactor",
+  "anomaly_rate": 0.00776325903151422,
+  "holdout_recall": 0.9666922879836024,
+  "holdout_false_alarm_rate": 0.2167563412759416,
+  "selection": {
+    "IsolationForest": {
+      "false_alarm_rate": 0.014604150653343582,
+      "recall": 0.043812451960030745,
+      "score": 0.02920830130668716
+    },
+    "LocalOutlierFactor": {
+      "false_alarm_rate": 0.2167563412759416,
+      "recall": 0.9666922879836024,
+      "score": 0.7499359467076608
+    }
+  },
+  "n_samples_trained": 13010,
+  "features_count": 18,
+  "mlflow_run_id": "51cd43f518e84d058fd90316b7a78815",
+  "status": "HEALTHY"
+}
